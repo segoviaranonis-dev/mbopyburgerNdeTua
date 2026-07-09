@@ -1,0 +1,9 @@
+{
+  "name": "mbopyburger-nde-tua",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve public -p 3099",
+    "build": "node -e \"console.log('static site ready')\""
+  }
+}
