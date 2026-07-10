@@ -3,125 +3,165 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MBOPI GRILL · Menú · Delivery & Pick up</title>
-  <meta name="description" content="MBOPI GRILL — Pan de papa · 120 grs de carne. Delivery & Pick up. 0982 079-234" />
+  <title>MBOPI GRILL · Delivery & Pick up · 0982 079-234</title>
+  <meta name="description" content="MBOPI GRILL — Pan de papa · 120 grs. Pedí al 0982 079-234. Delivery & Pick up." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;1,9..40,400&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <link rel="icon" href="images/menu-mbopi-grill.jpeg" />
+  <link rel="icon" href="images/logo-menu.jpeg" />
 </head>
 <body>
   <div class="grain"></div>
 
+  <div class="phone-bar">
+    <a href="tel:+595982079234" class="phone-bar__link">
+      <span class="phone-bar__label">Pedí ahora</span>
+      <span class="phone-bar__num">0982 079-234</span>
+    </a>
+    <a href="https://wa.me/595982079234" class="phone-bar__wa" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+
   <header class="header">
-    <div class="header__brand">
-      <img src="images/menu-mbopi-grill.jpeg" alt="MBOPI GRILL" class="header__logo" width="52" height="52" />
-      <div>
-        <p class="header__tag">Mbopy = murciélago</p>
-        <h1 class="header__title">MBOPI GRILL</h1>
-        <p class="header__sub">Pan de papa · 120 grs de carne</p>
-      </div>
+    <div class="header__logo-wrap">
+      <img src="images/logo-menu.jpeg" alt="MBOPI GRILL — Mbopy murciélago" class="header__logo-full" />
     </div>
-    <a class="header__phone" href="tel:+595982079234">0982 079-234</a>
+    <div class="header__meta">
+      <p class="header__tag">Mbopy = murciélago · Pan de papa · 120 grs</p>
+      <a class="header__phone-big" href="tel:+595982079234">0982 079-234</a>
+      <p class="header__delivery">Delivery & Pick up</p>
+    </div>
   </header>
 
   <section class="hero">
-    <div class="hero__menu">
-      <img src="images/menu-mbopi-grill.jpeg" alt="Menú MBOPI GRILL" class="hero__menu-img" />
-    </div>
-    <div class="hero__actions">
-      <a class="btn btn--primary" href="tel:+595982079234">Pedí · 0982 079-234</a>
-      <p class="hero__note">Delivery & Pick up</p>
+    <img src="images/logo-menu.jpeg" alt="Menú MBOPI GRILL" class="hero__menu" />
+    <div class="hero__cta">
+      <a class="btn btn--primary btn--xl" href="tel:+595982079234">Llamá · 0982 079-234</a>
     </div>
   </section>
 
   <section id="burgers" class="menu-section">
-    <p class="section-kicker">Burgers</p>
-    <h2 class="section-title">Menú</h2>
-    <p class="section-sub">Simple · Doble · Pan de papa</p>
+    <h2 class="section-title">Burgers</h2>
+    <p class="section-sub">Simple · Doble</p>
 
     <div class="grid">
       <article class="card">
-        <img src="images/menu-mbopi-grill.jpeg" alt="Bacon Cheddar" loading="lazy" />
+        <div class="card__img">
+          <img src="images/products/prod-bacon-cheddar.jpg" alt="Bacon Cheddar" loading="lazy" />
+          <span class="price-tag">25.000 / 35.000</span>
+        </div>
         <div class="card__body">
           <h3>Bacon Cheddar</h3>
           <p>Pan de papa, doble cheddar, panceta.</p>
-          <p class="card__price">Simple 25.000 · Doble 35.000 Gs.</p>
+          <div class="card__prices">
+            <span>Simple <strong>25.000 Gs.</strong></span>
+            <span>Doble <strong>35.000 Gs.</strong></span>
+          </div>
         </div>
       </article>
-      <article class="card">
-        <img src="images/menu-mbopi-grill.jpeg" alt="Cheese Bacon" loading="lazy" />
+
+      <article class="card card--highlight">
+        <div class="card__img">
+          <img src="images/products/prod-cheese-bacon.jpg" alt="Cheese Bacon" loading="lazy" />
+          <span class="price-tag">25.000 / 35.000</span>
+        </div>
         <div class="card__body">
           <h3>Cheese Bacon</h3>
           <p>Pan de papa, cheddar, katupyry, panceta.</p>
-          <p class="card__price">Simple 25.000 · Doble 35.000 Gs.</p>
+          <div class="card__prices">
+            <span>Simple <strong>25.000 Gs.</strong></span>
+            <span>Doble <strong>35.000 Gs.</strong></span>
+          </div>
         </div>
       </article>
+
       <article class="card">
-        <img src="images/menu-mbopi-grill.jpeg" alt="Clásica Burger" loading="lazy" />
+        <div class="card__img">
+          <img src="images/products/prod-clasica.jpg" alt="Clásica Burger" loading="lazy" />
+          <span class="price-tag">25.000 / 35.000</span>
+        </div>
         <div class="card__body">
           <h3>Clásica Burger</h3>
           <p>Pan de papa, cheddar, huevo, tomate, lechuga repollada.</p>
-          <p class="card__price">Simple 25.000 · Doble 35.000 Gs.</p>
+          <div class="card__prices">
+            <span>Simple <strong>25.000 Gs.</strong></span>
+            <span>Doble <strong>35.000 Gs.</strong></span>
+          </div>
         </div>
       </article>
+
       <article class="card">
-        <img src="images/menu-mbopi-grill.jpeg" alt="Oklahoma Burger" loading="lazy" />
+        <div class="card__img">
+          <img src="images/products/prod-oklahoma.jpg" alt="Oklahoma Burger" loading="lazy" />
+          <span class="price-tag price-tag--premium">30.000 / 40.000</span>
+        </div>
         <div class="card__body">
           <h3>Oklahoma Burger</h3>
           <p>Pan de papa, cebolla aplastada con la carne, doble cheddar, pepinillos.</p>
-          <p class="card__price">Simple 30.000 · Doble 40.000 Gs.</p>
+          <div class="card__prices">
+            <span>Simple <strong>30.000 Gs.</strong></span>
+            <span>Doble <strong>40.000 Gs.</strong></span>
+          </div>
         </div>
       </article>
+
       <article class="card card--featured">
-        <img src="images/menu-mbopi-grill.jpeg" alt="Mbopi Onion" loading="lazy" />
+        <div class="card__img">
+          <img src="images/products/prod-mbopi-onion.jpg" alt="Mbopi Onion" loading="lazy" />
+          <span class="price-tag price-tag--premium">30.000 / 40.000</span>
+        </div>
         <div class="card__body">
           <h3>Mbopi Onion</h3>
           <p>Pan de papa, cheddar, salsa BBQ, aros de cebolla.</p>
-          <p class="card__price">Simple 30.000 · Doble 40.000 Gs.</p>
+          <div class="card__prices">
+            <span>Simple <strong>30.000 Gs.</strong></span>
+            <span>Doble <strong>40.000 Gs.</strong></span>
+          </div>
         </div>
       </article>
     </div>
   </section>
 
   <section id="papas" class="menu-section menu-section--alt">
-    <p class="section-kicker">Papas</p>
-    <div class="papas-list">
-      <div class="papas-item">
-        <img src="images/menu-mbopi-grill.jpeg" alt="" class="papas-item__thumb" />
+    <h2 class="section-title">Papas</h2>
+    <div class="papas-grid">
+      <article class="papas-card">
+        <img src="images/products/prod-papas-fritas.jpg" alt="Papas fritas" />
         <div>
           <h3>Papas fritas</h3>
-          <p>Chico 10.000 · Grande 15.000 Gs.</p>
+          <p class="papas-price">Chico <strong>10.000</strong> · Grande <strong>15.000 Gs.</strong></p>
         </div>
-      </div>
-      <div class="papas-item">
-        <img src="images/menu-mbopi-grill.jpeg" alt="" class="papas-item__thumb" />
+      </article>
+      <article class="papas-card">
+        <img src="images/products/prod-papas-cheddar.jpg" alt="Papas cheddar panceta" />
         <div>
           <h3>Papas con cheddar y panceta</h3>
-          <p>22.000 Gs.</p>
+          <p class="papas-price"><strong>22.000 Gs.</strong></p>
         </div>
-      </div>
-      <div class="papas-item">
-        <img src="images/menu-mbopi-grill.jpeg" alt="" class="papas-item__thumb" />
+      </article>
+      <article class="papas-card">
+        <img src="images/products/prod-papas-cheddar.jpg" alt="Papas cheddar katupyry panceta" />
         <div>
           <h3>Papas con cheddar, katupyry y panceta</h3>
-          <p>24.000 Gs.</p>
+          <p class="papas-price"><strong>24.000 Gs.</strong></p>
         </div>
-      </div>
+      </article>
     </div>
   </section>
 
   <section class="cta">
-    <img src="images/menu-mbopi-grill.jpeg" alt="MBOPI GRILL logo menú" class="cta__logo" />
+    <img src="images/logo-menu.jpeg" alt="MBOPI GRILL" class="cta__logo" />
     <h2>Delivery & Pick up</h2>
-    <a class="btn btn--primary btn--lg" href="tel:+595982079234">0982 079-234</a>
-    <a class="btn btn--wa" href="https://wa.me/595982079234" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn btn--primary btn--xl" href="tel:+595982079234">0982 079-234</a>
+    <a class="btn btn--wa btn--lg" href="https://wa.me/595982079234" target="_blank" rel="noopener">WhatsApp</a>
   </section>
 
   <footer class="footer">
-    <p>MBOPI GRILL · Naranja · Negro · Amarillo</p>
-    <p class="footer__phone"><a href="tel:+595982079234">0982 079-234</a></p>
+    <img src="images/logo-menu.jpeg" alt="" class="footer__logo" />
+    <a href="tel:+595982079234" class="footer__phone">0982 079-234</a>
+    <p>MBOPI GRILL · @mbopigrillpy</p>
   </footer>
+
+  <a href="https://wa.me/595982079234" class="fab-wa" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
 </body>
 </html>

@@ -1,249 +1,332 @@
 :root {
   --orange: #e85d04;
+  --orange-bright: #ff6b00;
   --black: #0a0a0a;
-  --black-soft: #141414;
+  --black-soft: #161616;
   --yellow: #ffd100;
   --cream: #f5efe6;
   --text: #f0ebe3;
-  --muted: #9a9088;
+  --muted: #a89f96;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
 
 body {
   font-family: "DM Sans", system-ui, sans-serif;
   background: var(--black);
   color: var(--text);
-  line-height: 1.6;
+  line-height: 1.55;
+  padding-bottom: 5rem;
 }
 
 .grain {
   pointer-events: none;
   position: fixed;
   inset: 0;
-  z-index: 9999;
-  opacity: 0.035;
+  z-index: 9998;
+  opacity: 0.03;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
-.header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 1rem clamp(1rem, 4vw, 2.5rem);
-  border-bottom: 1px solid rgba(232, 93, 4, 0.35);
-  background: rgba(10, 10, 10, 0.95);
+/* Barra teléfono fija arriba */
+.phone-bar {
   position: sticky;
   top: 0;
-  z-index: 100;
-  backdrop-filter: blur(10px);
+  z-index: 200;
+  display: flex;
+  align-items: stretch;
+  background: linear-gradient(90deg, var(--orange), var(--orange-bright));
+  box-shadow: 0 4px 20px rgba(232, 93, 4, 0.4);
 }
 
-.header__brand { display: flex; align-items: center; gap: 0.85rem; }
-
-.header__logo {
-  border-radius: 10px;
-  object-fit: cover;
-  object-position: top center;
-  border: 2px solid var(--orange);
+.phone-bar__link {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 0.65rem 1rem;
+  text-decoration: none;
+  color: var(--black);
 }
+
+.phone-bar__label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.phone-bar__num {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.5rem;
+  letter-spacing: 0.06em;
+}
+
+.phone-bar__wa {
+  display: flex;
+  align-items: center;
+  padding: 0 1.25rem;
+  background: #128c7e;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+/* Header logo grande */
+.header {
+  text-align: center;
+  padding: 1.5rem 1rem 1rem;
+  border-bottom: 1px solid rgba(232, 93, 4, 0.25);
+}
+
+.header__logo-full {
+  width: min(280px, 85vw);
+  border-radius: 12px;
+  margin: 0 auto;
+  display: block;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+}
+
+.header__meta { margin-top: 1rem; }
 
 .header__tag {
-  font-size: 0.6rem;
-  text-transform: uppercase;
-  letter-spacing: 0.18em;
+  font-size: 0.72rem;
   color: var(--yellow);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
 }
 
-.header__title {
+.header__phone-big {
+  display: inline-block;
+  margin: 0.5rem 0;
   font-family: "Bebas Neue", sans-serif;
-  font-size: 1.6rem;
-  color: var(--cream);
-  letter-spacing: 0.06em;
-  line-height: 1;
-}
-
-.header__sub { font-size: 0.72rem; color: var(--muted); }
-
-.header__phone {
-  font-family: "Bebas Neue", sans-serif;
-  font-size: 1.35rem;
+  font-size: clamp(2rem, 8vw, 3rem);
   color: var(--yellow);
   text-decoration: none;
-  letter-spacing: 0.04em;
-  white-space: nowrap;
+  letter-spacing: 0.05em;
+  text-shadow: 0 0 30px rgba(255, 209, 0, 0.35);
 }
 
-.header__phone:hover { color: var(--orange); }
+.header__phone-big:hover { color: var(--orange-bright); }
 
-.hero {
-  padding: 1.5rem clamp(1rem, 4vw, 2.5rem) 2rem;
-  text-align: center;
-}
-
-.hero__menu-img {
-  width: min(100%, 420px);
-  border-radius: 12px;
-  border: 2px solid var(--orange);
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
-}
-
-.hero__actions { margin-top: 1.25rem; }
-
-.hero__note {
-  margin-top: 0.75rem;
+.header__delivery {
   font-family: "Playfair Display", serif;
   font-style: italic;
   color: var(--orange);
   font-size: 1.1rem;
 }
 
+/* Hero menú */
+.hero {
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+
+.hero__menu {
+  width: min(100%, 400px);
+  border-radius: 12px;
+  border: 2px solid var(--orange);
+}
+
+.hero__cta { margin-top: 1.25rem; }
+
 .btn {
   display: inline-block;
-  padding: 0.75rem 1.5rem;
+  padding: 0.85rem 1.75rem;
   border-radius: 999px;
   font-weight: 700;
   text-decoration: none;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  font-size: 0.85rem;
+  font-size: 0.9rem;
   transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .btn:hover { transform: translateY(-2px); }
 
 .btn--primary {
-  background: var(--orange);
+  background: var(--yellow);
   color: var(--black);
-  box-shadow: 0 8px 24px rgba(232, 93, 4, 0.35);
+  box-shadow: 0 8px 28px rgba(255, 209, 0, 0.35);
 }
 
-.btn--lg { font-size: 1.1rem; padding: 1rem 2rem; }
+.btn--xl {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.4rem;
+  padding: 1rem 2rem;
+  letter-spacing: 0.06em;
+}
 
 .btn--wa {
-  margin-left: 0.75rem;
   background: #25d366;
   color: #fff;
+  margin-top: 0.75rem;
 }
 
+.btn--lg { font-size: 1rem; padding: 0.9rem 1.75rem; }
+
+/* Menu sections */
 .menu-section {
-  padding: 3rem clamp(1rem, 4vw, 2.5rem);
+  padding: 2.5rem clamp(0.85rem, 4vw, 2rem);
   max-width: 1100px;
   margin: 0 auto;
 }
 
 .menu-section--alt {
-  background: var(--black-soft);
   max-width: none;
+  background: var(--black-soft);
   border-top: 1px solid rgba(255, 255, 255, 0.06);
-}
-
-.section-kicker {
-  text-align: center;
-  font-family: "Playfair Display", serif;
-  font-style: italic;
-  color: var(--orange);
-  font-size: 1.25rem;
 }
 
 .section-title {
   text-align: center;
-  font-family: "Bebas Neue", sans-serif;
-  font-size: 2.5rem;
-  letter-spacing: 0.1em;
-  margin: 0.25rem 0;
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-size: 2rem;
+  color: var(--orange);
+  margin-bottom: 0.25rem;
 }
 
 .section-sub {
   text-align: center;
   color: var(--muted);
   font-size: 0.85rem;
-  margin-bottom: 2rem;
+  margin-bottom: 1.75rem;
 }
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.35rem;
 }
 
 .card {
   background: var(--black-soft);
-  border-radius: 12px;
+  border-radius: 14px;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  transition: border-color 0.25s, transform 0.25s;
 }
 
-.card img {
+.card:hover {
+  border-color: rgba(232, 93, 4, 0.5);
+  transform: translateY(-4px);
+}
+
+.card--highlight { border-color: rgba(255, 209, 0, 0.25); }
+.card--featured { border-color: rgba(255, 209, 0, 0.45); }
+
+.card__img {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: #000;
+}
+
+.card__img img {
   width: 100%;
-  aspect-ratio: 4/3;
+  height: 100%;
   object-fit: cover;
-  object-position: top center;
+  transition: transform 0.4s;
 }
 
-.card--featured { border-color: rgba(255, 209, 0, 0.35); }
+.card:hover .card__img img { transform: scale(1.05); }
 
-.card__body { padding: 1rem 1.15rem 1.25rem; }
+.price-tag {
+  position: absolute;
+  bottom: 0.75rem;
+  right: 0.75rem;
+  background: var(--yellow);
+  color: var(--black);
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1rem;
+  padding: 0.35rem 0.65rem;
+  border-radius: 6px;
+  letter-spacing: 0.03em;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.price-tag--premium { background: var(--orange); color: #fff; }
+
+.card__body { padding: 1.1rem 1.2rem 1.3rem; }
 
 .card__body h3 {
   font-family: "Bebas Neue", sans-serif;
-  font-size: 1.25rem;
+  font-size: 1.35rem;
   letter-spacing: 0.05em;
   color: var(--cream);
   margin-bottom: 0.35rem;
 }
 
-.card__body p { font-size: 0.88rem; color: var(--muted); }
-
-.card__price {
-  margin-top: 0.5rem !important;
-  color: var(--yellow) !important;
-  font-weight: 600;
+.card__body > p {
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-bottom: 0.75rem;
 }
 
-.papas-list {
-  max-width: 640px;
-  margin: 1.5rem auto 0;
+.card__prices {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.card__prices strong {
+  color: var(--yellow);
+  font-size: 1rem;
+}
+
+/* Papas */
+.papas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.papas-card {
   display: flex;
   flex-direction: column;
-  gap: 1rem;
-}
-
-.papas-item {
-  display: flex;
-  gap: 1rem;
-  align-items: center;
-  padding: 0.75rem;
+  background: var(--black);
+  border-radius: 12px;
+  overflow: hidden;
   border: 1px solid rgba(232, 93, 4, 0.2);
-  border-radius: 10px;
 }
 
-.papas-item__thumb {
-  width: 72px;
-  height: 72px;
-  border-radius: 8px;
+.papas-card img {
+  width: 100%;
+  aspect-ratio: 4/3;
   object-fit: cover;
-  object-position: top center;
-  flex-shrink: 0;
 }
 
-.papas-item h3 {
+.papas-card div { padding: 1rem 1.1rem 1.2rem; }
+
+.papas-card h3 {
   font-family: "Bebas Neue", sans-serif;
-  font-size: 1.1rem;
+  font-size: 1.15rem;
   color: var(--cream);
+  margin-bottom: 0.35rem;
 }
 
-.papas-item p { font-size: 0.85rem; color: var(--yellow); }
+.papas-price { color: var(--yellow); font-size: 0.95rem; }
+.papas-price strong { font-size: 1.1rem; }
 
+/* CTA */
 .cta {
   text-align: center;
-  padding: 3rem 1.5rem 4rem;
-  background: radial-gradient(ellipse at center, rgba(232, 93, 4, 0.12), transparent 65%);
+  padding: 3rem 1.25rem 4rem;
+  background: radial-gradient(ellipse at center, rgba(232, 93, 4, 0.15), transparent 70%);
 }
 
 .cta__logo {
-  width: 100px;
+  width: 140px;
   border-radius: 12px;
   margin-bottom: 1rem;
   border: 2px solid var(--orange);
@@ -257,23 +340,55 @@ body {
   margin-bottom: 1.25rem;
 }
 
+/* Footer */
 .footer {
   text-align: center;
-  padding: 1.5rem;
+  padding: 2rem 1rem 1rem;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
-  font-size: 0.8rem;
-  color: var(--muted);
 }
 
-.footer__phone a {
+.footer__logo {
+  width: 100px;
+  border-radius: 10px;
+  margin-bottom: 0.75rem;
+  opacity: 0.95;
+}
+
+.footer__phone {
+  display: block;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2rem;
   color: var(--yellow);
   text-decoration: none;
-  font-family: "Bebas Neue", sans-serif;
-  font-size: 1.2rem;
   letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
 }
 
-@media (max-width: 520px) {
-  .header__phone { font-size: 1.1rem; }
-  .btn--wa { display: block; margin: 0.75rem auto 0; max-width: 200px; }
+.footer p { font-size: 0.8rem; color: var(--muted); }
+
+/* FAB WhatsApp */
+.fab-wa {
+  position: fixed;
+  bottom: 1.25rem;
+  right: 1.25rem;
+  z-index: 150;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #25d366;
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.45);
+}
+
+.fab-wa:hover { transform: scale(1.08); }
+
+@media (min-width: 768px) {
+  .phone-bar__num { font-size: 1.75rem; }
+  .header__logo-full { width: 320px; }
 }
