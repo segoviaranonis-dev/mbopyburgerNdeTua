@@ -1,20 +1,14 @@
-# Mbopy Burger Ñe'ẽ Túa
+# MBOPI GRILL — **proyecto paralelo**
 
-Experiencia ranchera minimalista · 5 sabores · Mbopy = murciélago
+> **No es Nexus / RIMEC / CHUSAR.** Ver [`PROYECTO_PARALELO.md`](./PROYECTO_PARALELO.md).
 
-## Colores
+Sitio estático · menú hamburguesas · Delivery & Pick up.
 
-- Naranja `#FF6B00`
-- Negro `#0A0A0A`
-- Amarillo `#FFD100`
+## Live
 
-## Sabores
-
-1. **Gurujaka** — picante místico
-2. **Tũĩ** — raíz guaraní (ñ nasal)
-3. **Karaya** — carbón y brasas
-4. **Black Berry** — pan negro, mora, actitud premium
-5. **Soy el puto REY** — doble carne, corona dorada
+- **Web:** https://mbopyburger.vercel.app
+- **WhatsApp:** https://wa.me/595982079234
+- **Tel:** 0982 079-234
 
 ## Local
 
@@ -22,8 +16,19 @@ Experiencia ranchera minimalista · 5 sabores · Mbopy = murciélago
 npm run dev
 ```
 
-Abre http://localhost:3099
+http://localhost:3099
 
 ## Deploy
 
-Conectado a Vercel desde `public/` como output estático.
+```bash
+npx vercel --prod
+```
+
+## Brand
+
+- **Mbopy** = murciélago
+- Colores: naranja `#FF6B00` · negro `#0A0A0A` · amarillo `#FFD100`
+
+## Repo holding (solo puntero)
+
+`C:\Users\hecto\Nexus_Core\PROYECTO_PARALELO_MBOPY_BURGER.md` — explica que **no se mezcla** con el monorepo.
